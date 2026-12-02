@@ -1,0 +1,5 @@
+# Python 3.11+ (pc/.venv: Python 3.13)
+bleak==0.22.3
+numpy==2.4.6
+matplotlib==3.11.2
+pyserial==3.5        # only for sensor.gps / sensor.multi --gps
